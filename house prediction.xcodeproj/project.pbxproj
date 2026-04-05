@@ -24,15 +24,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		04131E482F499DC600985732 /* daily Practice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "daily Practice.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		04131E552F499DC700985732 /* daily PracticeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "daily PracticeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		04131E5F2F499DC700985732 /* daily PracticeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "daily PracticeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04131E482F499DC600985732 /* house prediction.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "house prediction.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04131E552F499DC700985732 /* house predictionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "house predictionTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04131E5F2F499DC700985732 /* house predictionUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "house predictionUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		04131E4A2F499DC600985732 /* daily Practice */ = {
+		04131E4A2F499DC600985732 /* house prediction */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "daily Practice";
+			path = "house prediction";
 			sourceTree = "<group>";
 		};
 		04131E582F499DC700985732 /* daily PracticeTests */ = {
@@ -75,7 +75,7 @@
 		04131E3F2F499DC600985732 = {
 			isa = PBXGroup;
 			children = (
-				04131E4A2F499DC600985732 /* daily Practice */,
+				04131E4A2F499DC600985732 /* house prediction */,
 				04131E582F499DC700985732 /* daily PracticeTests */,
 				04131E622F499DC700985732 /* daily PracticeUITests */,
 				04131E492F499DC600985732 /* Products */,
@@ -85,9 +85,9 @@
 		04131E492F499DC600985732 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				04131E482F499DC600985732 /* daily Practice.app */,
-				04131E552F499DC700985732 /* daily PracticeTests.xctest */,
-				04131E5F2F499DC700985732 /* daily PracticeUITests.xctest */,
+				04131E482F499DC600985732 /* house prediction.app */,
+				04131E552F499DC700985732 /* house predictionTests.xctest */,
+				04131E5F2F499DC700985732 /* house predictionUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		04131E472F499DC600985732 /* daily Practice */ = {
+		04131E472F499DC600985732 /* house prediction */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 04131E692F499DC700985732 /* Build configuration list for PBXNativeTarget "daily Practice" */;
+			buildConfigurationList = 04131E692F499DC700985732 /* Build configuration list for PBXNativeTarget "house prediction" */;
 			buildPhases = (
 				04131E442F499DC600985732 /* Sources */,
 				04131E452F499DC600985732 /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				04131E4A2F499DC600985732 /* daily Practice */,
+				04131E4A2F499DC600985732 /* house prediction */,
 			);
-			name = "daily Practice";
+			name = "house prediction";
 			packageProductDependencies = (
 			);
 			productName = "daily Practice";
-			productReference = 04131E482F499DC600985732 /* daily Practice.app */;
+			productReference = 04131E482F499DC600985732 /* house prediction.app */;
 			productType = "com.apple.product-type.application";
 		};
-		04131E542F499DC700985732 /* daily PracticeTests */ = {
+		04131E542F499DC700985732 /* house predictionTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 04131E6C2F499DC700985732 /* Build configuration list for PBXNativeTarget "daily PracticeTests" */;
+			buildConfigurationList = 04131E6C2F499DC700985732 /* Build configuration list for PBXNativeTarget "house predictionTests" */;
 			buildPhases = (
 				04131E512F499DC700985732 /* Sources */,
 				04131E522F499DC700985732 /* Frameworks */,
@@ -133,16 +133,16 @@
 			fileSystemSynchronizedGroups = (
 				04131E582F499DC700985732 /* daily PracticeTests */,
 			);
-			name = "daily PracticeTests";
+			name = "house predictionTests";
 			packageProductDependencies = (
 			);
 			productName = "daily PracticeTests";
-			productReference = 04131E552F499DC700985732 /* daily PracticeTests.xctest */;
+			productReference = 04131E552F499DC700985732 /* house predictionTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		04131E5E2F499DC700985732 /* daily PracticeUITests */ = {
+		04131E5E2F499DC700985732 /* house predictionUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 04131E6F2F499DC700985732 /* Build configuration list for PBXNativeTarget "daily PracticeUITests" */;
+			buildConfigurationList = 04131E6F2F499DC700985732 /* Build configuration list for PBXNativeTarget "house predictionUITests" */;
 			buildPhases = (
 				04131E5B2F499DC700985732 /* Sources */,
 				04131E5C2F499DC700985732 /* Frameworks */,
@@ -156,11 +156,11 @@
 			fileSystemSynchronizedGroups = (
 				04131E622F499DC700985732 /* daily PracticeUITests */,
 			);
-			name = "daily PracticeUITests";
+			name = "house predictionUITests";
 			packageProductDependencies = (
 			);
 			productName = "daily PracticeUITests";
-			productReference = 04131E5F2F499DC700985732 /* daily PracticeUITests.xctest */;
+			productReference = 04131E5F2F499DC700985732 /* house predictionUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 04131E432F499DC600985732 /* Build configuration list for PBXProject "daily Practice" */;
+			buildConfigurationList = 04131E432F499DC600985732 /* Build configuration list for PBXProject "house prediction" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				04131E472F499DC600985732 /* daily Practice */,
-				04131E542F499DC700985732 /* daily PracticeTests */,
-				04131E5E2F499DC700985732 /* daily PracticeUITests */,
+				04131E472F499DC600985732 /* house prediction */,
+				04131E542F499DC700985732 /* house predictionTests */,
+				04131E5E2F499DC700985732 /* house predictionUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		04131E572F499DC700985732 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 04131E472F499DC600985732 /* daily Practice */;
+			target = 04131E472F499DC600985732 /* house prediction */;
 			targetProxy = 04131E562F499DC700985732 /* PBXContainerItemProxy */;
 		};
 		04131E612F499DC700985732 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 04131E472F499DC600985732 /* daily Practice */;
+			target = 04131E472F499DC600985732 /* house prediction */;
 			targetProxy = 04131E602F499DC700985732 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -467,7 +467,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/daily Practice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/daily Practice";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/house prediction.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/house prediction";
 			};
 			name = Debug;
 		};
@@ -488,7 +488,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/daily Practice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/daily Practice";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/house prediction.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/house prediction";
 			};
 			name = Release;
 		};
@@ -533,7 +533,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		04131E432F499DC600985732 /* Build configuration list for PBXProject "daily Practice" */ = {
+		04131E432F499DC600985732 /* Build configuration list for PBXProject "house prediction" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				04131E672F499DC700985732 /* Debug */,
@@ -542,7 +542,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		04131E692F499DC700985732 /* Build configuration list for PBXNativeTarget "daily Practice" */ = {
+		04131E692F499DC700985732 /* Build configuration list for PBXNativeTarget "house prediction" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				04131E6A2F499DC700985732 /* Debug */,
@@ -551,7 +551,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		04131E6C2F499DC700985732 /* Build configuration list for PBXNativeTarget "daily PracticeTests" */ = {
+		04131E6C2F499DC700985732 /* Build configuration list for PBXNativeTarget "house predictionTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				04131E6D2F499DC700985732 /* Debug */,
@@ -560,7 +560,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		04131E6F2F499DC700985732 /* Build configuration list for PBXNativeTarget "daily PracticeUITests" */ = {
+		04131E6F2F499DC700985732 /* Build configuration list for PBXNativeTarget "house predictionUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				04131E702F499DC700985732 /* Debug */,
